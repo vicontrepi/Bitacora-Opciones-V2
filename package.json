@@ -1,0 +1,8 @@
+{
+  "name": "bitacora-opciones-pro",
+  "version": "7.6.7",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.21.5"
+  }
+}
